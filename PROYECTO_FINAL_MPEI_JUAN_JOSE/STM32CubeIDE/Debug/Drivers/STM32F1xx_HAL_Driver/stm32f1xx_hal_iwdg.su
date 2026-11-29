@@ -1,0 +1,2 @@
+/Users/juanchitiva/STM32CubeIDE/workspace_2.2.0/PROYECTO_FINAL_MPEI/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_iwdg.c:164:19:HAL_IWDG_Init	24	static
+/Users/juanchitiva/STM32CubeIDE/workspace_2.2.0/PROYECTO_FINAL_MPEI/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_iwdg.c:238:19:HAL_IWDG_Refresh	16	static
